@@ -1,0 +1,103 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background-color: #f6f8fa;
+    margin: 0;
+    padding: 0;
+    color: #24292e;
+    line-height: 1.6;
+}
+
+/* Header estilo GitHub */
+header {
+    background-color: #24292e;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.3rem;
+    font-weight: 600;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 1rem;
+    opacity: 0.85;
+}
+
+/* Área principal */
+section {
+    padding: 30px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    margin-top: -20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+}
+
+/* Títulos */
+h2 {
+    color: #24292e;
+    margin-top: 30px;
+    font-size: 1.6rem;
+    border-bottom: 1px solid #d8dee4;
+    padding-bottom: 5px;
+}
+
+/* Listas */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Links estilo GitHub */
+a {
+    color: #0969da;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Caixa de citação estilo GitHub */
+.quote {
+    background-color: #24292e;
+    color: #ffffff;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+.quote small {
+    display: block;
+    margin-top: 10px;
+    text-align: right;
+    opacity: 0.7;
+}
+
+/* Footer estilo GitHub */
+footer {
+    background-color: #24292e;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+footer a {
+    color: #58a6ff;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
